@@ -1,6 +1,6 @@
 # Hi, I'm Ashish Choudhary 👋
 
-🚀 Passionate about Java Development, Backend Technologies, Full Stack Development, Database Management, Software Engineering.
+🚀 Passionate about Java Development,Full Stack Development,Database Management,Software Engineering.
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Java+Full+Stack;React.js)](https://git.io/typing-svg)
 
 ---
