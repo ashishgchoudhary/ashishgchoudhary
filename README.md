@@ -36,7 +36,7 @@ LinkedIn:(https://www.linkedin.com/in/ashishgchoudhary/)
 
 Email:ashishgovindchoudhary@gmail.com
 
-⭐ Always learning, building, and improving
+
 ---
 [![Resume](https://img.shields.io/badge/Resume-View-blue?style=for-the-badge)](https://drive.google.com/file/d/1MIFrAoolrUv7DB1USvh3wP9zsL-K7_SG/view?usp=sharing)
 ---
