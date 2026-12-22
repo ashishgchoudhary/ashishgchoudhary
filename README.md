@@ -17,13 +17,13 @@
 ---
 ## 🛠️ Projects
 
-Chain of Command: Multi-Agent AI Orchestration System.
+- **[Chain of Command](https://github.com/akulkarni14/chain-of-command-mcp):** Multi-Agent AI Orchestration System.
 
-RFID-Based POS System: Point of Sale application using RFID technology.
+- **[RFID-Based POS System](https://github.com/ashishgchoudhary/RFID-POS-System-with-Website):** Point of Sale application using RFID technology.
 
-To-Do Application: Task management application using JavaScript and Node.js.
+- **[Tic-Tac-Toe Game](https://github.com/ashishgchoudhary/Tic-Tac-Toe-Game):** Interactive two-player game built using HTML, CSS and JavaScript.
 
-Number Guessing Game: Interactive browser-based game using HTML, CSS and JavaScript.
+- **Number Guessing Game:** Interactive browser-based game using HTML, CSS and JavaScript.
 
 ---
 ## 🎯 Currently
