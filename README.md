@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Ashish Choudhary 👋
 
-<!--
-**ashishgchoudhary/ashishgchoudhary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Passionate about Java Development, Backend Technologies, Full Stack Development, Database Management, Software Engineering.
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Java+Full+Stack;React.js)](https://git.io/typing-svg)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+🎓 B.Tech Graduate in Computer Science & Engineering (AI & ML) from YCCE, Nagpur.
+
+💻 Aspiring Java Developer passionate about software development and problem-solving.
+
+🚀 Technical Skills
+
+  JavaScript, Core Java, OOP, JDBC, Hibernate, HTML, CSS, SQL.
+
+🛠️ Projects
+
+Chain of Command: Multi-Agent AI Orchestration System.
+
+RFID-Based POS System: Point of Sale application using RFID technology.
+
+To-Do Application: Task management application using JavaScript and Node.js.
+
+Number Guessing Game: Interactive browser-based game using HTML, CSS and JavaScript.
+
+🎯 Currently
+
+Exploring real-world software development projects.
+
+📫 Connect With Me
+
+LinkedIn:(https://www.linkedin.com/in/ashishgchoudhary/)
+
+Email:ashishgovindchoudhary@gmail.com
+
+⭐ Always learning, building, and improving
+---
+[![Resume](https://img.shields.io/badge/Resume-View-blue?style=for-the-badge)](https://drive.google.com/file/d/1MIFrAoolrUv7DB1USvh3wP9zsL-K7_SG/view?usp=sharing)
+---
