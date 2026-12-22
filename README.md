@@ -32,7 +32,7 @@ Exploring real-world software development projects.
 
 📫 Connect With Me
 
-LinkedIn:(https://www.linkedin.com/in/ashishgchoudhary/)
+LinkedIn:https://www.linkedin.com/in/ashishgchoudhary/
 
 Email:ashishgovindchoudhary@gmail.com
 
