@@ -2,8 +2,8 @@
 
 🚀 Passionate about Java Development,Full Stack Development,Database Management,Software Engineering.
    [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Java+Full+Stack;React.js)](https://git.io/typing-svg)
+   
 ---
-
 ## 🚀 About Me
 🎓 B.Tech Graduate in Computer Science & Engineering (AI & ML) from YCCE, Nagpur.
 
