@@ -9,12 +9,14 @@
 🎓 B.Tech Graduate in Computer Science & Engineering (AI & ML) from YCCE, Nagpur.
 
 💻 Aspiring Java Developer passionate about software development and problem-solving.
+
 ---
-##🚀 Technical Skills
+## 🚀 Technical Skills
 
   JavaScript, Core Java, OOP, JDBC, Hibernate, HTML, CSS, SQL.
+  
 ---
-##🛠️ Projects
+## 🛠️ Projects
 
 Chain of Command: Multi-Agent AI Orchestration System.
 
@@ -25,7 +27,7 @@ To-Do Application: Task management application using JavaScript and Node.js.
 Number Guessing Game: Interactive browser-based game using HTML, CSS and JavaScript.
 
 ---
-##🎯 Currently
+## 🎯 Currently
 
 Exploring real-world software development projects.
 
