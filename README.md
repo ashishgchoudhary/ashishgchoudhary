@@ -23,7 +23,7 @@
 
 - **[Tic-Tac-Toe Game](https://github.com/ashishgchoudhary/Tic-Tac-Toe-Game):** Interactive two-player game built using HTML, CSS and JavaScript.
 
-- **Number Guessing Game:** Interactive browser-based game using HTML, CSS and JavaScript.
+- **[Number Guessing Game](https://github.com/ashishgchoudhary/Number-Guessing-Game):** Interactive browser-based game using HTML, CSS and JavaScript.
 
 ---
 ## 🎯 Currently
